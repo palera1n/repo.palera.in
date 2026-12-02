@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@v2
 
       - name: Install build requirements
-        run: sudo apt-get -y install lz4
+        run: sudo apt-get -y install lz4 apt-utils
 
       - name: Get commit SHA
         id: vars
